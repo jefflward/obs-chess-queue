@@ -26,7 +26,7 @@ The Form's **Accepting responses** setting and `Queue Controls!A2` are separate 
 1. In the linked spreadsheet, open **Extensions → Apps Script**.
 2. Replace the starter code in `Code.gs` with the contents of [`apps-script/Code.gs`](./apps-script/Code.gs), then save.
 3. Select **Deploy → New deployment**, choose **Web app**, set **Execute as** to **Me**, and set **Who has access** to **Anyone**. Authorize the script when prompted.
-4. Copy the web app URL ending in `/exec`. The endpoint is publicly reachable and returns only the queue data shown in the overlay, so do not add private fields to its response.
+4. Copy the web app URL ending in `/exec`. To find it later, open the Apps Script project and choose **Deploy → Manage deployments**, select the web app deployment, and copy its **Web app URL**. The endpoint is publicly reachable and returns queue usernames and game formats, so keep the URL in a private note and do not add it to this repository or add private fields to the response.
 
 ## Run locally
 
@@ -35,7 +35,7 @@ npm install
 cp .env.example .env
 ```
 
-Paste the Apps Script URL into `GOOGLE_APPS_SCRIPT_URL` in `.env`. By default, the script expects the response tab to be named `Form Responses 1`, with `Chess.com username`, `Preferred game format`, and `Queue Status` headers. The game-format column is optional. If your response tab has a different name, change `RESPONSES_SHEET_NAME` in `apps-script/Code.gs` before deploying.
+Paste the Apps Script URL into `GOOGLE_APPS_SCRIPT_URL` in `.env`. The `.env` file is local and is excluded from Git. By default, the script expects the response tab to be named `Form Responses 1`, with `Chess.com username`, `Preferred game format`, and `Queue Status` headers. The game-format column is optional. If your response tab has a different name, change `RESPONSES_SHEET_NAME` in `apps-script/Code.gs` before deploying.
 
 Run the app:
 
