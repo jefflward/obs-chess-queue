@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OBS Chess Queue</title>
+    <link rel="stylesheet" href="/overlay.css">
+    <link id="theme" rel="stylesheet" href="/themes/metal.css">
+    <script src="/overlay.js" defer></script>
+</head>
+<body>
+    <main class="queue-panel">
+        <header class="queue-heading">
+            <h1>Viewer queue</h1>
+            <span id="queue-status" class="queue-status" data-state="loading" aria-live="polite">Loading</span>
+        </header>
+        <ol id="queue-list" class="queue-list" aria-live="polite">
+            <li class="queue-empty">Connecting to the queue…</li>
+        </ol>
+        <p id="last-updated" class="last-updated"></p>
+    </main>
+</body>
+</html>

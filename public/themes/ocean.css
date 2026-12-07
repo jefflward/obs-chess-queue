@@ -1,0 +1,14 @@
+:root {
+    --green: #ffd166;
+    --text: #ffffff;
+    --channel-user: rgba(255, 255, 255, 0.78);
+    --header-text: #ffffff;
+    --header-bg: rgba(3, 22, 48, 0.76);
+    --row-bg: rgba(3, 22, 48, 0.42);
+    --stripe: rgba(3, 22, 48, 0.3);
+    --divider: rgba(255, 255, 255, 0.22);
+    --shadow: 0 1px 3px rgba(0, 10, 30, 1);
+    --closed-text: #ffd166;
+    --playing-green: #81b64c;
+    --playing-bg: rgba(129, 182, 76, 0.18);
+}
